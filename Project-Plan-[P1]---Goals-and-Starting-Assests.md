@@ -8,7 +8,7 @@
 
 **Responsible:** Victory
 
-** Details: **
+**Details:**
 Ideally the main fragment or a sub fragment should created such that it would be easy to pull in that view to body of dialogue. This way users can see a quick refresher without loosing context.
 
 # Future projects
