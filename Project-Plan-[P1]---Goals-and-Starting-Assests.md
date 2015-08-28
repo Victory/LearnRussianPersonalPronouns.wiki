@@ -1,6 +1,6 @@
 # Projects in progress (PS1)
 
-## MS1 - Creating a Noun Case Refresher
+## MS1 - Creating a Noun Case Refresher Activity
 
 **What:** Create a refreshers page that can be linked to from other parts of the source code
 
